@@ -49,7 +49,7 @@ The three-stage amplifier is a pnp-npn-pnp _daisy-chain_ of complementary, high-
 
 # Assembly
 
-Check out our [assembly video on youtube](https://www.youtube.com/watch?v=jhC7QUwKuIA)!
+Check out our [assembly video on youtube (for revision 1.0)](https://www.youtube.com/watch?v=jhC7QUwKuIA)!
 
 Assembly of the _Transistor Audion_ is straightforward. First, all SMD parts are soldered onto the PCB. To this purpose, a soldering iron having a point-shaped tip and temperature control (320°C), a pair of point-shaped electronic tweezers, and 0.3 mm or 0.5 mm flux-cored soldering wire are required. A 10 % solution of rosin in isopropanol, a good working loupe or a binocular loupe, a paper cutter, a desoldering pump, and a tweezer-shaped impedance meter are helpful too (but not necessarily required), as well as a clean and clear table surface. SMD components are soooo small...
 
