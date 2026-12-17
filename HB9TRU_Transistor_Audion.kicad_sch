@@ -7031,7 +7031,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2k2"
 			(at 120.65 44.45 90)
 			(effects
 				(font

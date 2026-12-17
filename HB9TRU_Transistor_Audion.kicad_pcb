@@ -4611,7 +4611,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2k2"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "8a2d6e81-e4a0-4871-aa3f-57a9f9e8f860")
@@ -4646,7 +4646,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2889436"
+		(property "LCSC" "C17520"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
