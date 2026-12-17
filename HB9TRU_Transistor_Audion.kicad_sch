@@ -5,7 +5,7 @@
 	(uuid "adfffcc4-ec8b-4581-b658-d02d883d84ea")
 	(paper "A4")
 	(title_block
-		(rev "1.0")
+		(rev "1.1")
 	)
 	(lib_symbols
 		(symbol "Connector:AudioJack3"
@@ -3066,7 +3066,7 @@
 		)
 		(uuid "072d8cbe-f14a-4b18-bd93-763eb73613c1")
 	)
-	(text "HB9TRU Transistor Audion\nRev 1.0, (c) 2023, CC0"
+	(text "HB9TRU Transistor Audion\nRev 1.1, (c) 2023, 2026, CC0"
 		(exclude_from_sim no)
 		(at 19.05 30.48 0)
 		(effects

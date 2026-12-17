@@ -8643,7 +8643,7 @@
 			)
 		)
 	)
-	(gr_text "Based on work by DK7JD\nRev 1.0, (c) 2023, CC0"
+	(gr_text "Based on work by DK7JD\nRev 1.1, (c) 2023, 2026, CC0"
 		(at 166 34.75 0)
 		(layer "F.SilkS")
 		(uuid "6f1c5f52-7f80-4f4b-af78-b9f44b94c2cb")
